@@ -1,10 +1,10 @@
-Sermon Journal & Verse Notes
+Sermon Notes & Prayer Journal
 
 Terms of use · Version of 15 December 2026
 
 com.alexoko.versediary
 
-How to use Sermon Journal & Verse Notes, protect your data and understand your rights if something goes wrong.
+How to use Sermon Notes & Prayer Journal, protect your data and understand your rights if something goes wrong.
 
 Private notes and backups
 
@@ -12,7 +12,7 @@ Entries may reveal personal beliefs or information about others. Check the recip
 
 When these terms apply
 
-I am Alex Ovcinnikov, the developer of Sermon Journal & Verse Notes. These terms cover your use of the app in relation to me. They apply only if validly agreed between us. Viewing this page or continuing to use the app does not by itself change any existing contract.
+I am Alex Ovcinnikov, the developer of Sermon Notes & Prayer Journal. These terms cover your use of the app in relation to me. They apply only if validly agreed between us. Viewing this page or continuing to use the app does not by itself change any existing contract.
 
 The version we agreed on applies. Individually agreed terms take precedence. You retain all mandatory rights under the law applicable to you.
 
